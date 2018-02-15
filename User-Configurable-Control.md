@@ -4,15 +4,15 @@ I approach the design much as I would if I were implementing it with C++ classes
 
 Each element of the control system is an instance of a sub-class of a general functional unit. The configuration file drives a "factory" which generates those instances and the interconnections between them.
 
-The basic model is a form of publisher/subscriber. Each unit, identified by its name as a subsection, e.g. [[Some_unit]], supports a list of subscribing inputs from other units.
+The basic model is a form of publisher/subscriber. Each unit, identified by its name as a subsection, e.g. `[[Some_unit]]`, supports a list of subscribing inputs from other units.
 
 Each unit is described in the (cascading) configuration by its type and a dictionary entry for each named input. Each of those named inputs corresponds to a "setter" function within the code implementing the unit subclass.
 
-[[My_Widget]]
-type = Widget
-first_input = Left_Sensor
-another = Right_Widget
-gain = 3.0
+> `[[My_Widget]]`
+> `type = Widget`
+> `first_input = Left_Sensor`
+> `another = Right_Widget`
+> `gain = 3.0`
 
 This would describe an instance of "Widget" which we call "My_Widget".
 It has some input functions:
