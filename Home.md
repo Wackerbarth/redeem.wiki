@@ -1,1 +1,3 @@
-Welcome to the redeem wiki!
+A wiki related to Redeem design.
+
+Please see [[Design Thoughts]] for initial content.
