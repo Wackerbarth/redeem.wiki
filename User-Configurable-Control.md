@@ -8,12 +8,13 @@ The basic model is a form of publisher/subscriber. Each unit, identified by its 
 
 Each unit is described in the (cascading) configuration by its type and a dictionary entry for each named input. Each of those named inputs corresponds to a "setter" function within the code implementing the unit subclass.
 
-> `[[My_Widget]]`
-> `type = Widget`
-> `first_input = Left_Sensor`
-> `another = Right_Widget`
-> `gain = 3.0`
-
+```
+[[My_Widget]]   
+type = Widget  
+first_input = Left_Sensor  
+another = Right_Widget  
+gain = 3.0  
+```
 This would describe an instance of "Widget" which we call "My_Widget".
 It has some input functions:
 set_first_input(), set_another(), and set_gain().
