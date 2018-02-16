@@ -5,16 +5,16 @@
 Kp = 100.
 Ki = 10.
 Kd = 30.
-input = {E}_Temperature
+input = REQUIRED
 target = 0.0
 
 [[gate]]
-input = 0
+input = REQUIRED
 disabler = false
 
 [Controllers]
 
-[Hot_End_Controller]
+[[Hot_End_Controller]]
 type = PID_Controller
 input = Hot_End_Temperature
 Kp = M301_P
@@ -48,7 +48,7 @@ type = FlipFlop
 set = Hot_End_Alarm
 reset = Reset_Temperature_Fault
 
-[[gate]]
+[[Hot_End_Protection]]
 type = gate
 input = Hot_End_Controller
 disabler = Temperature_Fault
