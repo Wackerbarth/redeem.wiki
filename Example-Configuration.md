@@ -12,7 +12,7 @@ target = 0.0
 input = REQUIRED
 disabler = false
 
-[Control_units]
+[CONTROL_UNITS]
 
 [[Hot_End_Controller]]
 type = PID_Controller
@@ -48,14 +48,14 @@ type = FlipFlop
 set = Hot_End_Alarm
 reset = Reset_Temperature_Fault
 
-[[Hot_End_Protection]]
+[[Hot_End_Protector]]
 type = gated
 input = Hot_End_Controller
 disabler = Temperature_Fault
 output = Hot_End_Heater
 
 [SETTINGS]
-# These a a shorthand version of Control_units which have type = setting
+# These are a shorthand version of CONTROL_UNITS which have type = setting
 
 [[M301_I]]
 code = "M301"
